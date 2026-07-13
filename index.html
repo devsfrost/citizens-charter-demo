@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#032c68">
+  <meta name="description" content="Camiguin LGU Information and Visitor Experience Kiosk mockup.">
+  <title>Camiguin LGU Information &amp; Visitor Experience Kiosk</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="kiosk-shell">
+    <aside class="sidebar" aria-label="Camiguin information and quick start">
+      <div class="brand-lockup">
+        <div class="seal-crop" role="img" aria-label="Provincial Government of Camiguin seal"></div>
+        <div class="brand-copy">
+          <span>Provincial Government of</span>
+          <strong>Camiguin</strong>
+        </div>
+      </div>
+      <p class="brand-tagline">The Island Born of Fire</p>
+
+      <section class="welcome-copy" aria-labelledby="welcome-title">
+        <h2 id="welcome-title" data-i18n="welcomeTitle">Welcome!</h2>
+        <p data-i18n="welcomeBody">This kiosk provides information to help you easily access government services and explore the Province of Camiguin.</p>
+      </section>
+
+      <section class="quick-start" aria-labelledby="quick-start-title">
+        <div class="section-kicker section-kicker--light">
+          <h2 id="quick-start-title" data-i18n="quickStart">Quick Start</h2>
+          <span aria-hidden="true"></span>
+        </div>
+        <div class="quick-start-list">
+          <button type="button" class="quick-start-button" data-search-term="Business Permit">
+            <span class="quick-icon quick-icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 7V5h8v2m-10 0h12a1 1 0 0 1 1 1v11H5V8a1 1 0 0 1 1-1Zm4 4v4m4-4v4"/></svg>
+            </span>
+            <span data-i18n="businessPermit">Business Permit</span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+          <button type="button" class="quick-start-button" data-search-term="Cedula Community Tax">
+            <span class="quick-icon quick-icon--green" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 20v-9l7-5 7 5v9M9 20v-5h6v5M8 5h8"/></svg>
+            </span>
+            <span data-i18n="cedula">Cedula / Community Tax</span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+          <button type="button" class="quick-start-button" data-search-term="Barangay Clearance">
+            <span class="quick-icon quick-icon--orange" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 20v-8h16v8M7 12V8l5-4 5 4v4M9 20v-4h6v4"/></svg>
+            </span>
+            <span data-i18n="barangayClearance">Barangay Clearance</span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+          <button type="button" class="quick-start-button" data-search-term="Building Permit">
+            <span class="quick-icon quick-icon--violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 20V7h6v13m2 0V4h6v16M8 10h1m-1 3h1m7-6h1m-1 3h1m-1 3h1"/></svg>
+            </span>
+            <span data-i18n="buildingPermit">Building Permit</span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+          <button type="button" class="quick-start-button" data-search-term="Traffic Motor Vehicle">
+            <span class="quick-icon quick-icon--teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m5 16 1.5-5h11l1.5 5M4 16h16v4h-2v-2H6v2H4v-4Zm4 0h.01M16 16h.01"/></svg>
+            </span>
+            <span data-i18n="trafficServices">Traffic / MV Services</span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <div class="sidebar-scenic" aria-hidden="true"></div>
+      <p class="community-tagline">Connecting People,<br>Building Communities.<br>Developing Camiguin.</p>
+    </aside>
+
+    <main class="main-content home-content" id="main-content">
+      <header class="page-header home-header">
+        <div>
+          <h1 data-i18n="homeHeading">LGU Information &amp;<br>Visitor Experience Kiosk</h1>
+          <p data-i18n="homeSubheading">Your guide to government services and everything Camiguin.</p>
+        </div>
+        <div class="datetime-card" aria-label="Current date and time in Camiguin">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2v4m12-4v4M4 9h16M5 4h14a1 1 0 0 1 1 1v15H4V5a1 1 0 0 1 1-1Z"/></svg>
+          <div class="date-copy"><strong data-current-date>May 21, 2024</strong><span data-current-day>Tuesday</span></div>
+          <span class="datetime-divider" aria-hidden="true"></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/></svg>
+          <div class="time-copy"><strong data-current-time>10:30</strong><span data-current-period>AM</span></div>
+        </div>
+      </header>
+
+      <form class="smart-search" data-search-form role="search">
+        <span class="search-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+        </span>
+        <label for="smart-search-input">
+          <strong data-i18n="smartSearch">Smart Search</strong>
+          <span data-i18n="searchHelp">Ask a question or type what you need.</span>
+        </label>
+        <input id="smart-search-input" name="query" type="search" autocomplete="off" placeholder="e.g. I need a business permit" data-i18n-placeholder="searchPlaceholder">
+        <button type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+        </button>
+      </form>
+
+      <section class="home-features" aria-label="Kiosk services">
+        <div class="feature-grid feature-grid--five">
+          <a class="feature-card" href="./citizens-charter.html" data-tone="blue">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><path d="M13 52h38M18 52V29h28v23M14 29l18-15 18 15M25 38h14M25 44h14M28 29v-7h8v7"/></svg>
+            </span>
+            <h2 data-i18n="charterTitle">Citizens’ Charter</h2>
+            <p data-i18n="charterDesc">View services, requirements, processing time, fees and downloadable forms.</p>
+          </a>
+
+          <button type="button" class="feature-card" data-tone="green" data-panel="building-directory">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M12 52h40M17 52V21h24v31M41 30h8v22M24 29h5m6 0h1m-12 8h5m6 0h1m-12 8h5m6 0h1M14 21l15-10 15 10"/></svg></span>
+            <h2 data-i18n="buildingDirectory">Building Directory</h2>
+            <p data-i18n="buildingDirectoryDesc">Find offices and locate your way around the Capitol Building.</p>
+          </button>
+
+          <button type="button" class="feature-card" data-tone="teal" data-panel="map">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="m9 20 14-7 18 8 14-7v31l-14 7-18-8-14 7V20Zm14-7v31m18-23v31"/><circle cx="33" cy="27" r="5"/></svg></span>
+            <h2 data-i18n="mapTitle">Map of Camiguin</h2>
+            <p data-i18n="mapDesc">Explore Camiguin. Find places, attractions and important locations.</p>
+          </button>
+
+          <button type="button" class="feature-card" data-tone="purple" data-panel="government-directory">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="20" r="8"/><circle cx="15" cy="27" r="6"/><circle cx="49" cy="27" r="6"/><path d="M20 50V39c0-7 5-11 12-11s12 4 12 11v11M5 50V39c0-5 4-8 10-8m44 19V39c0-5-4-8-10-8"/></svg></span>
+            <h2 data-i18n="governmentDirectory">Government Directory</h2>
+            <p data-i18n="governmentDirectoryDesc">Know your leaders and the offices that serve you.</p>
+          </button>
+
+          <button type="button" class="feature-card" data-tone="orange" data-panel="news">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M13 34h9l26-15v28L22 34m0 0 6 18h-9l-5-18m34-6 7-5m-7 15 8 3"/></svg></span>
+            <h2 data-i18n="newsTitle">News &amp; Announcements</h2>
+            <p data-i18n="newsDesc">Stay updated with the latest advisories, programs and public notices.</p>
+          </button>
+        </div>
+
+        <div class="feature-grid feature-grid--six">
+          <button type="button" class="feature-card feature-card--compact" data-tone="coral" data-panel="downloads">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M17 9h24l8 8v36H17V9Zm24 0v10h9M24 28h17M24 36h17m-9 5v13m-6-6 6 6 6-6"/></svg></span>
+            <h2 data-i18n="downloadCenter">Download Center</h2>
+            <p data-i18n="downloadDesc">Scan to download forms, permitting templates and brochures.</p>
+          </button>
+          <button type="button" class="feature-card feature-card--compact" data-tone="blue" data-panel="faq">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M12 29c0-12 9-20 22-20s22 8 22 20-9 20-22 20h-8L14 56l4-12c-4-4-6-9-6-15Z"/><path d="M27 24c1-5 11-6 13-1 3 7-7 7-7 14m0 5v1"/></svg></span>
+            <h2 data-i18n="faqTitle">FAQ</h2>
+            <p data-i18n="faqDesc">Find answers to common questions about our services and procedures.</p>
+          </button>
+          <button type="button" class="feature-card feature-card--compact" data-tone="pink" data-panel="tourism">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M9 50c9-8 18-12 28-12s16 4 20 12H9Zm19-13 3-22m0 0c-8 1-12 5-13 10 5-2 9-1 13 2m0-12c8 0 13 4 15 9-6-2-11 0-15 4M16 40c1-8 0-14-3-19m3 7c-4-2-7-2-10 0m10-7c4-3 8-3 12-1"/></svg></span>
+            <h2 data-i18n="tourismTitle">Tourism Information</h2>
+            <p data-i18n="tourismDesc">Discover attractions, hotels, festivals, restaurants and travel guides.</p>
+          </button>
+          <button type="button" class="feature-card feature-card--compact" data-tone="red" data-panel="emergency">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M20 10h10l5 13-7 5c4 8 9 13 17 17l5-7 13 5v10c0 5-5 8-10 7C28 55 9 36 4 11 3 6 6 2 11 2"/></svg></span>
+            <h2 data-i18n="emergencyTitle">Emergency Contacts</h2>
+            <p data-i18n="emergencyDesc">Important hotline numbers for emergencies and assistance.</p>
+          </button>
+          <button type="button" class="feature-card feature-card--compact" data-tone="purple" data-panel="events">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M12 14h40v39H12V14Zm0 12h40M22 8v12m20-12v12M21 34h5m8 0h5m8 0h5M21 43h5m8 0h5"/></svg></span>
+            <h2 data-i18n="eventsTitle">Events Calendar</h2>
+            <p data-i18n="eventsDesc">See upcoming events, activities and important schedules.</p>
+          </button>
+          <button type="button" class="feature-card feature-card--compact" data-tone="amber" data-panel="help">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="27" cy="22" r="11"/><path d="M8 54c0-13 7-20 19-20s19 7 19 20M49 9l2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6Z"/></svg></span>
+            <h2 data-i18n="helpTitle">I Need Help With…</h2>
+            <p data-i18n="helpDesc">Tell us what you need and we’ll guide you to the right office and services.</p>
+          </button>
+        </div>
+      </section>
+
+      <section class="quick-access" aria-labelledby="quick-access-heading">
+        <div class="section-kicker">
+          <h2 id="quick-access-heading" data-i18n="quickAccess">Quick Access</h2><span aria-hidden="true"></span>
+        </div>
+        <div class="quick-access-grid">
+          <button type="button" data-panel="hours"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/></svg><span data-i18n="officeHours">Office Hours</span></button>
+          <button type="button" data-panel="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2c2 4 4 6 8 8l2-3 5 2v4c0 2-2 3-4 3C10 22 2 14 1 6 1 4 3 3 5 3Z"/></svg><span data-i18n="contactUs">Contact Us</span></button>
+          <button type="button" data-panel="feedback"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-6Z"/></svg><span data-i18n="feedback">Feedback</span></button>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Kiosk controls">
+      <a class="bottom-home" href="./index.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8v10h-6v-6H9v6H3V11Z"/></svg><span data-i18n="home">Home</span></a>
+      <button type="button" class="bottom-explore" data-focus-search><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V6a2 2 0 0 1 4 0v5-8a2 2 0 0 1 4 0v8-6a2 2 0 0 1 4 0v10c0 4-3 7-7 7h-1c-3 0-5-1-7-4l-3-4a2 2 0 0 1 3-3l3 3"/></svg><span data-i18n="tapExplore">Tap Anywhere to Explore</span></button>
+      <span class="bottom-separator" aria-hidden="true"></span>
+      <button type="button" data-language="en" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9Z"/></svg><span>English</span></button>
+      <button type="button" data-language="fil" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h10v10H4V5Zm6 10 4 4m-2-7 5 5m0-9h3v12h-8"/></svg><span>Filipino</span></button>
+      <button type="button" data-toggle-large-text aria-pressed="false"><span class="text-size-icon" aria-hidden="true">aA</span><span data-i18n="largeText">Large Text</span></button>
+      <button type="button" data-open-accessibility><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M5 8h14m-7 0v5m0 0-4 8m4-8 4 8M7 11l5 2 5-2"/></svg><span data-i18n="accessibility">Accessibility</span></button>
+    </nav>
+  </div>
+
+  <dialog class="kiosk-dialog" id="kiosk-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div><span class="dialog-eyebrow">Camiguin Information Kiosk</span><h2 id="dialog-title">Information</h2></div>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="Close dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      </div>
+      <div class="dialog-body" id="dialog-content"></div>
+    </div>
+  </dialog>
+
+  <script src="./assets/service-catalog.js" defer></script>
+  <script src="./assets/vendor/qrcode.min.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>
